@@ -4,7 +4,6 @@
 
 ### Deep Learning-Based Rice Variety Classification Web Application
 
-<div align="center">
 
 <h1>Deep Learning-Based Rice Variety Classification for Automated Identification</h1>
 
