@@ -4,26 +4,28 @@
 
 ### Deep Learning-Based Rice Variety Classification Web Application
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TensorFlow-2.22.0-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-Deep%20Learning-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
-  <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://ricelens.streamlit.app/">
-    <img src="https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit%20Cloud-success?style=for-the-badge" alt="Live Demo" />
-  </a>
-  <a href="https://www.kaggle.com/datasets/muratkokludataset/rice-image-dataset">
-    <img src="https://img.shields.io/badge/📊%20Dataset-Kaggle%20Rice%20Images-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Dataset" />
-  </a>
-</p>
+<h1>Deep Learning-Based Rice Variety Classification for Automated Identification</h1>
 
-**Classifying 5 distinct rice varieties (`Arborio`, `Basmati`, `Ipsala`, `Jasmine`, `Karacadag`) using Custom CNN & MobileNetV2 Transfer Learning.**
+[![Open in Streamlit](https://img.shields.io/badge/Open_in_Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://ricelens.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep_Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-API-D00000?style=flat&logo=keras&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-Rice_Image_Dataset-20BEFF?style=flat&logo=kaggle&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=flat)
 
----
+<br>
+
+![Test Accuracy](https://img.shields.io/badge/Test_Accuracy-98.40%25-brightgreen?style=flat)
+![Models](https://img.shields.io/badge/Models-2-blue?style=flat)
+![Classes](https://img.shields.io/badge/Classes-5-purple?style=flat)
+![Dataset](https://img.shields.io/badge/Dataset-10%2C000_Images-6f42c1?style=flat)
+
+<h3>Small grains, accurate classification.</h3>
+
+<p>Upload · Classify · Identify</p>
 
 </div>
 
