@@ -366,7 +366,4 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 | Best Accuracy | Best Macro F1 | Lowest Loss | Models | Classes | Test Split |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **98.40%** | **0.9840** | **0.0466** | 2 | 5 | 1,500 images |
-
-<sub>Built with ❤️ for Machine Learning UAP — Universitas Muhammadiyah Malang</sub>
-
 </div>
