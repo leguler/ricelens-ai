@@ -1,5 +1,5 @@
 streamlit
-tensorflow
+tensorflow-cpu==2.16.2
 pyarrow<20
 numpy<2
 pillow
