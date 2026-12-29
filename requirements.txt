@@ -1,5 +1,6 @@
 streamlit
 tensorflow
 pyarrow<20
+numpy<2
 pillow
 pandas
