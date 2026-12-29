@@ -1,4 +1,5 @@
 streamlit
 tensorflow
+pyarrow<20
 pillow
 pandas
